@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Project Title | Josiah Hoogasian</title>
+  <!-- ../ means "go up one folder", since this file lives in the projects/ folder -->
+  <link rel="stylesheet" href="../style.css">
+  <style>
+    .project { max-width: 760px; margin: 0 auto; padding: 48px 24px; }
+    .project h1 { max-width: none; font-size: clamp(1.8rem, 4vw, 2.4rem); }
+    .project h2 { margin-top: 40px; font-size: 1.3rem; }
+    .project img { width: 100%; border-radius: 10px; border: 1px solid var(--border); margin: 16px 0 6px; display: block; }
+    .caption { color: var(--muted); font-size: 0.85rem; margin: 0 0 16px; }
+    .facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; margin: 24px 0; }
+    .facts div { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; }
+    .facts strong { display: block; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
+    .back { display: inline-block; margin-bottom: 20px; text-decoration: none; }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="brand" href="../index.html">Josiah Hoogasian</a>
+    <nav>
+      <a href="../index.html#projects">All projects</a>
+      <a href="../index.html#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main class="project">
+    <a class="back" href="../index.html#projects">&larr; Back to projects</a>
+
+    <h1>Project Title</h1>
+    <p class="lead">One-sentence summary of what you built and why it mattered.</p>
+
+    <div class="facts">
+      <div><strong>Course / Team</strong>ME 301 / Team of 4</div>
+      <div><strong>My role</strong>Lead designer, FEA</div>
+      <div><strong>Timeline</strong>Fall 2026, 10 weeks</div>
+      <div><strong>Tools</strong>SolidWorks, ANSYS, MATLAB</div>
+    </div>
+
+    <img src="../images/project1.jpg" alt="Describe the image for screen readers">
+    <p class="caption">Caption: what the viewer is looking at.</p>
+
+    <h2>The problem</h2>
+    <p>What needed solving? Include the requirements and constraints (budget, size, load, deadline, materials).</p>
+
+    <h2>My approach</h2>
+    <p>How you tackled it: concepts considered, why you chose your design, and key decisions. Mention the calculations or analysis you did (hand calcs, FEA, thermal analysis, etc.).</p>
+
+    <h2>Design and analysis</h2>
+    <p>Show the engineering: key equations, assumptions, simulation setup, mesh or convergence checks, and results. Add a figure or two.</p>
+    <img src="../images/project1-analysis.jpg" alt="FEA stress plot of the bracket">
+    <p class="caption">Caption: e.g., von Mises stress at 2x design load.</p>
+
+    <h2>Build and testing</h2>
+    <p>How it was made (machining, 3D printing, welding) and how you tested it. Compare test results with your predictions.</p>
+
+    <h2>Results</h2>
+    <ul>
+      <li>Quantified result, e.g., reduced weight 18% versus the baseline.</li>
+      <li>Quantified result, e.g., tested to 2x design load without yielding.</li>
+      <li>Quantified result, e.g., met the budget at $85 of $100.</li>
+    </ul>
+
+    <h2>What I learned</h2>
+    <p>What went wrong, what you would change next time, and what skills you gained.</p>
+
+    <p><a href="../index.html#projects">&larr; Back to all projects</a></p>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Your Name</p>
+  </footer>
+
+</body>
+</html>
