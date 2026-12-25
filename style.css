@@ -1,23 +1,12 @@
 :root {
-  --bg: #ffffff;        /* page background */
-  --surface: #f5f7fa;   /* card and skills-box backgrounds */
-  --text: #1c2430;      /* main text */
-  --muted: #5b6676;     /* gray secondary text */
-  --accent: #0b5fff;    /* links, buttons, "eyebrow" text */
-  --border: #e2e7ee;    /* thin outlines */
+  --bg: #0f1419;        /* page background */
+  --surface: #171e26;   /* card and skills-box backgrounds */
+  --text: #e8edf3;      /* main text */
+  --muted: #9aa6b6;     /* gray secondary text */
+  --accent: #a78bfa;    /* links, buttons, "eyebrow" text */
+  --border: #263040;    /* thin outlines */
   --radius: 10px;
   --max: 1060px;
-}
-
-@media (prefers-color-scheme: light) {
-  :root {
-    --bg: #0f1419;
-    --surface: #171e26;
-    --text: #e8edf3;
-    --muted: #9aa6b6;
-    --accent: #4c1d95;
-    --border: #263040;
-  }
 }
 
 * { box-sizing: border-box; }
