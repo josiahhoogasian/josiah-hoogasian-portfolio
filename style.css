@@ -146,3 +146,5 @@ footer {
   .site-header nav a { margin: 0 10px; }
   main > section { padding: 44px 20px; }
 }
+
+.highlight { color: var(--accent); }
