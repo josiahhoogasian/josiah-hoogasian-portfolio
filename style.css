@@ -147,4 +147,4 @@ footer {
   main > section { padding: 44px 20px; }
 }
 
-.highlight { color: var(--accent); }
+.highlight { color: var(--text); }
